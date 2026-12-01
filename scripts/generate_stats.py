@@ -212,7 +212,6 @@ def collect_live():
         "hours": hours,
         "repo_langs": repo_langs,
         "commit_langs": commit_langs,
-        "activity": fetch_activity(),
     }
 
 
@@ -703,8 +702,8 @@ def activity_svg(act):
 def main():
     data = collect_demo() if "--demo" in sys.argv else collect_live()
     os.makedirs(OUT_DIR, exist_ok=True)
-    with open(os.path.join(OUT_DIR, "activity-overview.svg"), "w", encoding="utf-8") as f:
-        f.write(activity_svg(data["activity"]))
+    # Activity overview card is off. To bring it back, add "activity": fetch_activity() in
+    # collect_live() and write activity_svg(data["activity"]) to activity-overview.svg here.
     with open(os.path.join(OUT_DIR, "github-stats.svg"), "w", encoding="utf-8") as f:
         f.write(stats_svg(data))
     with open(os.path.join(OUT_DIR, "contribution-graph.svg"), "w", encoding="utf-8") as f:
