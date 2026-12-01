@@ -58,18 +58,18 @@
 <g class="fadein">
   <rect x="40" y="100" width="250" height="150" rx="16" class="tile"/>
   <text x="64" y="134" class="muted">Total contributions</text>
-  <text x="64" y="206" class="big">500</text>
+  <text x="64" y="206" class="big">513</text>
   <text x="64" y="232" class="accent">Jan 15, 2024 to present</text>
 
   <rect x="306" y="100" width="388" height="150" rx="16" class="tile-hl"/>
   <circle cx="402" cy="175" r="52" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="10"/>
   <circle cx="402" cy="175" r="52" fill="none" stroke="url(#ring)" stroke-width="10" stroke-linecap="round"
-          stroke-dasharray="326.73 326.73" transform="rotate(-90 402 175)" class="ringarc"/>
-  <text x="402" y="185" class="ringnum" text-anchor="middle">10</text>
+          stroke-dasharray="65.35 326.73" transform="rotate(-90 402 175)" class="ringarc"/>
+  <text x="402" y="185" class="ringnum" text-anchor="middle">2</text>
   <text x="402" y="203" class="small" text-anchor="middle">days</text>
   <text x="482" y="161" class="h2">Current streak</text>
-  <text x="482" y="183" class="accent">Nov 19 to Nov 28</text>
-  <text x="482" y="207" class="small">Matches the longest streak</text>
+  <text x="482" y="183" class="accent">Nov 30 to Dec 1</text>
+  <text x="482" y="207" class="small">8 days to beat your record</text>
 
   <rect x="710" y="100" width="250" height="150" rx="16" class="tile"/>
   <text x="734" y="134" class="muted">Longest streak</text>
@@ -99,7 +99,7 @@
 <rect x="385.3" y="404.8" width="21.6" height="5.2" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.200s"><title>08:00 - 4 commits</title></rect>
 <rect x="420.1" y="406.1" width="21.6" height="3.9" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.225s"><title>09:00 - 3 commits</title></rect>
 <text x="430.9" y="430" class="axis" text-anchor="middle">09</text>
-<rect x="455.0" y="402.2" width="21.6" height="7.8" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.250s"><title>10:00 - 6 commits</title></rect>
+<rect x="455.0" y="400.9" width="21.6" height="9.1" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.250s"><title>10:00 - 7 commits</title></rect>
 <rect x="489.8" y="393.1" width="21.6" height="16.9" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.275s"><title>11:00 - 13 commits</title></rect>
 <rect x="524.6" y="402.2" width="21.6" height="7.8" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.300s"><title>12:00 - 6 commits</title></rect>
 <text x="535.4" y="430" class="axis" text-anchor="middle">12</text>
@@ -111,9 +111,9 @@
 <rect x="698.8" y="384.0" width="21.6" height="26.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.425s"><title>17:00 - 20 commits</title></rect>
 <rect x="733.6" y="387.9" width="21.6" height="22.1" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.450s"><title>18:00 - 17 commits</title></rect>
 <text x="744.4" y="430" class="axis" text-anchor="middle">18</text>
-<rect x="768.5" y="389.2" width="21.6" height="20.8" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.475s"><title>19:00 - 16 commits</title></rect>
-<rect x="803.3" y="391.8" width="21.6" height="18.2" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.500s"><title>20:00 - 14 commits</title></rect>
-<rect x="838.1" y="345.0" width="21.6" height="65.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.525s"><title>21:00 - 50 commits</title></rect>
+<rect x="768.5" y="387.9" width="21.6" height="22.1" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.475s"><title>19:00 - 17 commits</title></rect>
+<rect x="803.3" y="389.2" width="21.6" height="20.8" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.500s"><title>20:00 - 16 commits</title></rect>
+<rect x="838.1" y="341.1" width="21.6" height="68.9" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.525s"><title>21:00 - 53 commits</title></rect>
 <text x="848.9" y="430" class="axis" text-anchor="middle">21</text>
 <rect x="873.0" y="397.0" width="21.6" height="13.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.550s"><title>22:00 - 10 commits</title></rect>
 <rect x="907.8" y="407.4" width="21.6" height="2.6" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.575s"><title>23:00 - 2 commits</title></rect>
@@ -137,14 +137,14 @@
 <text x="532" y="496" class="h2">Top languages by commit</text>
 <circle cx="538" cy="528" r="5" fill="#facc15"/><text x="552" y="532" class="label">JavaScript</text><text x="758" y="532" class="muted" text-anchor="end">38%</text>
 <circle cx="538" cy="554" r="5" fill="#ec4899"/><text x="552" y="558" class="label">C++</text><text x="758" y="558" class="muted" text-anchor="end">13%</text>
-<circle cx="538" cy="580" r="5" fill="#a855f7"/><text x="552" y="584" class="label">CSS</text><text x="758" y="584" class="muted" text-anchor="end">12%</text>
+<circle cx="538" cy="580" r="5" fill="#a855f7"/><text x="552" y="584" class="label">CSS</text><text x="758" y="584" class="muted" text-anchor="end">11%</text>
 <circle cx="538" cy="606" r="5" fill="#ef4444"/><text x="552" y="610" class="label">HTML</text><text x="758" y="610" class="muted" text-anchor="end">11%</text>
 <circle cx="538" cy="632" r="5" fill="#2dd4bf"/><text x="552" y="636" class="label">TypeScript</text><text x="758" y="636" class="muted" text-anchor="end">8%</text>
-<circle cx="844" cy="574.0" r="58" fill="none" stroke="#facc15" stroke-width="24" stroke-dasharray="136.79 364.42" stroke-dashoffset="-0.00" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.30s"/>
-<circle cx="844" cy="574.0" r="58" fill="none" stroke="#ec4899" stroke-width="24" stroke-dasharray="43.40 364.42" stroke-dashoffset="-139.79" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.42s"/>
-<circle cx="844" cy="574.0" r="58" fill="none" stroke="#a855f7" stroke-width="24" stroke-dasharray="39.46 364.42" stroke-dashoffset="-186.19" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.54s"/>
-<circle cx="844" cy="574.0" r="58" fill="none" stroke="#ef4444" stroke-width="24" stroke-dasharray="36.35 364.42" stroke-dashoffset="-228.65" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.66s"/>
-<circle cx="844" cy="574.0" r="58" fill="none" stroke="#2dd4bf" stroke-width="24" stroke-dasharray="24.90 364.42" stroke-dashoffset="-268.00" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.78s"/>
-<circle cx="844" cy="574.0" r="58" fill="none" stroke="#475569" stroke-width="24" stroke-dasharray="65.52 364.42" stroke-dashoffset="-295.91" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.90s"/>
+<circle cx="844" cy="574.0" r="58" fill="none" stroke="#facc15" stroke-width="24" stroke-dasharray="134.22 364.42" stroke-dashoffset="-0.00" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.30s"/>
+<circle cx="844" cy="574.0" r="58" fill="none" stroke="#ec4899" stroke-width="24" stroke-dasharray="44.70 364.42" stroke-dashoffset="-137.22" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.42s"/>
+<circle cx="844" cy="574.0" r="58" fill="none" stroke="#a855f7" stroke-width="24" stroke-dasharray="38.83 364.42" stroke-dashoffset="-184.92" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.54s"/>
+<circle cx="844" cy="574.0" r="58" fill="none" stroke="#ef4444" stroke-width="24" stroke-dasharray="35.63 364.42" stroke-dashoffset="-226.75" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.66s"/>
+<circle cx="844" cy="574.0" r="58" fill="none" stroke="#2dd4bf" stroke-width="24" stroke-dasharray="24.76 364.42" stroke-dashoffset="-265.38" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.78s"/>
+<circle cx="844" cy="574.0" r="58" fill="none" stroke="#475569" stroke-width="24" stroke-dasharray="68.28 364.42" stroke-dashoffset="-293.15" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.90s"/>
 <text x="844" y="580.0" class="donutnum" text-anchor="middle">38%</text><text x="844" y="598.0" class="small" text-anchor="middle">JavaScript</text>
 </svg>
