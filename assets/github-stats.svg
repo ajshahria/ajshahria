@@ -58,18 +58,18 @@
 <g class="fadein">
   <rect x="40" y="100" width="250" height="150" rx="16" class="tile"/>
   <text x="64" y="134" class="muted">Total contributions</text>
-  <text x="64" y="206" class="big">551</text>
+  <text x="64" y="206" class="big">560</text>
   <text x="64" y="232" class="accent">Jan 15, 2024 to present</text>
 
   <rect x="306" y="100" width="388" height="150" rx="16" class="tile-hl"/>
   <circle cx="402" cy="175" r="52" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="10"/>
   <circle cx="402" cy="175" r="52" fill="none" stroke="url(#ring)" stroke-width="10" stroke-linecap="round"
-          stroke-dasharray="0.00 326.73" transform="rotate(-90 402 175)" class="ringarc"/>
-  <text x="402" y="185" class="ringnum" text-anchor="middle">0</text>
+          stroke-dasharray="32.67 326.73" transform="rotate(-90 402 175)" class="ringarc"/>
+  <text x="402" y="185" class="ringnum" text-anchor="middle">1</text>
   <text x="402" y="203" class="small" text-anchor="middle">days</text>
   <text x="482" y="161" class="h2">Current streak</text>
-  <text x="482" y="183" class="accent">- to -</text>
-  <text x="482" y="207" class="small">Commit today to start a streak</text>
+  <text x="482" y="183" class="accent">Dec 8 to Dec 8</text>
+  <text x="482" y="207" class="small">9 days to beat your record</text>
 
   <rect x="710" y="100" width="250" height="150" rx="16" class="tile"/>
   <text x="734" y="134" class="muted">Longest streak</text>
@@ -97,9 +97,9 @@
 <text x="326.4" y="430" class="axis" text-anchor="middle">06</text>
 <rect x="350.5" y="408.0" width="21.6" height="2.0" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.175s"><title>07:00 - 1 commits</title></rect>
 <rect x="385.3" y="404.8" width="21.6" height="5.2" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.200s"><title>08:00 - 4 commits</title></rect>
-<rect x="420.1" y="406.1" width="21.6" height="3.9" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.225s"><title>09:00 - 3 commits</title></rect>
+<rect x="420.1" y="404.8" width="21.6" height="5.2" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.225s"><title>09:00 - 4 commits</title></rect>
 <text x="430.9" y="430" class="axis" text-anchor="middle">09</text>
-<rect x="455.0" y="400.9" width="21.6" height="9.1" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.250s"><title>10:00 - 7 commits</title></rect>
+<rect x="455.0" y="398.3" width="21.6" height="11.7" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.250s"><title>10:00 - 9 commits</title></rect>
 <rect x="489.8" y="393.1" width="21.6" height="16.9" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.275s"><title>11:00 - 13 commits</title></rect>
 <rect x="524.6" y="402.2" width="21.6" height="7.8" rx="4" fill="url(#bar)" class="bar" style="animation-delay:0.300s"><title>12:00 - 6 commits</title></rect>
 <text x="535.4" y="430" class="axis" text-anchor="middle">12</text>
@@ -140,11 +140,11 @@
 <circle cx="538" cy="580" r="5" fill="#a855f7"/><text x="552" y="584" class="label">CSS</text><text x="758" y="584" class="muted" text-anchor="end">11%</text>
 <circle cx="538" cy="606" r="5" fill="#ef4444"/><text x="552" y="610" class="label">HTML</text><text x="758" y="610" class="muted" text-anchor="end">10%</text>
 <circle cx="538" cy="632" r="5" fill="#2dd4bf"/><text x="552" y="636" class="label">TypeScript</text><text x="758" y="636" class="muted" text-anchor="end">10%</text>
-<circle cx="844" cy="574.0" r="58" fill="none" stroke="#facc15" stroke-width="24" stroke-dasharray="133.23 364.42" stroke-dashoffset="-0.00" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.30s"/>
-<circle cx="844" cy="574.0" r="58" fill="none" stroke="#ec4899" stroke-width="24" stroke-dasharray="43.01 364.42" stroke-dashoffset="-136.23" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.42s"/>
-<circle cx="844" cy="574.0" r="58" fill="none" stroke="#a855f7" stroke-width="24" stroke-dasharray="37.35 364.42" stroke-dashoffset="-182.24" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.54s"/>
-<circle cx="844" cy="574.0" r="58" fill="none" stroke="#ef4444" stroke-width="24" stroke-dasharray="34.91 364.42" stroke-dashoffset="-222.59" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.66s"/>
-<circle cx="844" cy="574.0" r="58" fill="none" stroke="#2dd4bf" stroke-width="24" stroke-dasharray="32.18 364.42" stroke-dashoffset="-260.50" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.78s"/>
-<circle cx="844" cy="574.0" r="58" fill="none" stroke="#475569" stroke-width="24" stroke-dasharray="65.75 364.42" stroke-dashoffset="-295.68" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.90s"/>
+<circle cx="844" cy="574.0" r="58" fill="none" stroke="#facc15" stroke-width="24" stroke-dasharray="132.27 364.42" stroke-dashoffset="-0.00" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.30s"/>
+<circle cx="844" cy="574.0" r="58" fill="none" stroke="#ec4899" stroke-width="24" stroke-dasharray="43.09 364.42" stroke-dashoffset="-135.27" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.42s"/>
+<circle cx="844" cy="574.0" r="58" fill="none" stroke="#a855f7" stroke-width="24" stroke-dasharray="37.46 364.42" stroke-dashoffset="-181.36" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.54s"/>
+<circle cx="844" cy="574.0" r="58" fill="none" stroke="#ef4444" stroke-width="24" stroke-dasharray="34.64 364.42" stroke-dashoffset="-221.82" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.66s"/>
+<circle cx="844" cy="574.0" r="58" fill="none" stroke="#2dd4bf" stroke-width="24" stroke-dasharray="32.33 364.42" stroke-dashoffset="-259.46" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.78s"/>
+<circle cx="844" cy="574.0" r="58" fill="none" stroke="#475569" stroke-width="24" stroke-dasharray="66.63 364.42" stroke-dashoffset="-294.79" transform="rotate(-90 844 574.0)" class="seg" style="animation-delay:0.90s"/>
 <text x="844" y="580.0" class="donutnum" text-anchor="middle">37%</text><text x="844" y="598.0" class="small" text-anchor="middle">JavaScript</text>
 </svg>
