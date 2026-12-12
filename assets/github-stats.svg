@@ -64,12 +64,12 @@
   <rect x="306" y="100" width="388" height="150" rx="16" class="tile-hl"/>
   <circle cx="402" cy="175" r="52" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="10"/>
   <circle cx="402" cy="175" r="52" fill="none" stroke="url(#ring)" stroke-width="10" stroke-linecap="round"
-          stroke-dasharray="32.67 326.73" transform="rotate(-90 402 175)" class="ringarc"/>
-  <text x="402" y="185" class="ringnum" text-anchor="middle">1</text>
+          stroke-dasharray="0.00 326.73" transform="rotate(-90 402 175)" class="ringarc"/>
+  <text x="402" y="185" class="ringnum" text-anchor="middle">0</text>
   <text x="402" y="203" class="small" text-anchor="middle">days</text>
   <text x="482" y="161" class="h2">Current streak</text>
-  <text x="482" y="183" class="accent">Dec 10 to Dec 10</text>
-  <text x="482" y="207" class="small">9 days to beat your record</text>
+  <text x="482" y="183" class="accent">- to -</text>
+  <text x="482" y="207" class="small">Commit today to start a streak</text>
 
   <rect x="710" y="100" width="250" height="150" rx="16" class="tile"/>
   <text x="734" y="134" class="muted">Longest streak</text>
