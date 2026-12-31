@@ -67,7 +67,20 @@ A freelance micro-task marketplace where clients post tasks, freelancers send pr
 
 [Live Application ↗](https://skillswap-client-bice.vercel.app) · [Client ↗](https://github.com/ajshahria/SkillSwap) · [Server ↗](https://github.com/ajshahria/SkillSwap-server)
 
-### 05. Tricora
+### 05. SportNest
+
+**Sports Booking · Web Application · Deployed**
+
+A booking website for sports facilities in Dhaka, where players reserve free hours and owners accept or decline each request.
+
+- A unique database index rejects a second booking of the same hour, even when two people book at once.
+- Prices are calculated by the server, so they cannot be changed in the browser.
+
+`React` `Express` `MongoDB` `Better Auth` `Tailwind CSS` `Vitest`
+
+[Live Application ↗](https://sportnest-dhaka.vercel.app) · [Source Code ↗](https://github.com/ajshahria/SportNest)
+
+### 06. Tricora
 
 **Compiler Construction · Team Project · Deployed**
 
